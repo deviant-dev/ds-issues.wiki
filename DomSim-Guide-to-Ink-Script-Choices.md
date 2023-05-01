@@ -1,4 +1,9 @@
-These are the custom choices added to Ink Script. For more information on Ink itself, see the Inkle’s how-to guide.
+# Summary
+These are the custom choices added to Ink Script. For more information on Ink itself, see [Inkle’s guide](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md).
+
+If you want to pull down and modify the DomSim ink scripts, have a look at the [DomSim Guide to Github](https://github.com/deviant-dev/ds-issues/wiki/DomSim-Guide-to-Github) for more information.
+
+***
 
 ## `[character-choice:<choice>]`
 Determines the player’s gender choice in the Hallway scene. 
