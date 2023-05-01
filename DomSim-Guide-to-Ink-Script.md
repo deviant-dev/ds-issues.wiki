@@ -10,7 +10,9 @@ Note: You can use all of these in the in-game debug console. While playing, pres
 
 ### `/action <action_name>`
 
-Triggers custom GameEvents that specific scenes or systems know about. Currently supported actions include:
+Triggers custom GameEvents that specific scenes or systems know about.
+
+Currently supported actions include:
 
 **<action_name>**---	**Description**
 
@@ -29,7 +31,9 @@ Triggers custom GameEvents that specific scenes or systems know about. Currently
 
 ### `/ambient <track>`
 
-Sets the ambient audio loop. Options are found in the Audio Ambient Bucket. For a complete list: `/list ambient`.
+Sets the ambient audio loop. Options are found in the Audio Ambient Bucket. 
+
+For a complete list: `/list ambient`.
 
 **<**track**>**---	**Description**
 
@@ -42,30 +46,22 @@ Sets the ambient audio loop. Options are found in the Audio Ambient Bucket. For 
 * none or off---	Turns off the ambient sound.
 
 
+### `/character <name> [<perform> [<emotion> [<intensity>]]]`
 
-### `[react-success] / [react-fail]`
+Selects a character to focus on and optionally set their current performance and emotion. For a complete list: **/list characters**. 
 
-This is used for testing the player for a ‘sudden jerk’ such as testing it the player is reacting appropriately to being slapped or spanked.
-
-* **[react-success]** is chosen when the player reacts in time.
-
-* **[react-fail]** is chosen when the player fails to react in time. (Like a very short [timeout].)
+For performance options, see **/perform** and for emotion options, see **/emotion** below.
 
 
-### `[character-choice:<choice>]`
+### `/emotion <emotion> [<intensity>]`
 
-Determines the player’s gender choice in the Hallway scene. Currently, the options are ‘male’ and ‘female’. Eventually, we hope to include ‘futa’ and break out pronouns and voice as separate options.
+Sets the focused characters current facial expression. 
 
-**<**choice**>**---	**Description**
-* male---	Chooses the male voice, body, and pronouns.
-* female---	Chooses the female voice, body, and pronouns.
-* pet--- (in-progress)	Chooses the female voice, body, and pronouns, but with a penis.
+If set, **<intensity>** will determine the amount of the expression to apply over neutral. 
+(Range from 1 to 100. Default is 100)
 
 
-### `[hold] / [roll]`
-These two are used in Nega’s dice game.
-* **[hold]** is selected when the player grabs the dice from Nega by pulling the trigger/pressing the mouse button.
-* **[roll]** is selected when the player releases the dice to roll them by releasing the trigger or mouse button.
+
 
 
 
@@ -96,19 +92,6 @@ Lists out the items in a specific bucket of assets.
 * vo---	List of all available VO lines available. (Warning: Very long).
 
 
-
-
-### `/character <name> [<perform> [<emotion> [<intensity>]]]`
-
-Selects a character to focus on and optionally set their current performance and emotion. For a complete list: **/list characters**. For performance options, see **/perform** and for emotion options, see **/emotion** below.
-
-### `/emotion <emotion> [<intensity>]`
-
-Sets the focused characters current facial expression.
-If set, **<intensity>** will determine the amount of the expression to apply over neutral. (Range from 1 to 100. Default is 100)
-
-
-
 ### `/load [<save_slot>]`
 
 Loads the most recent save or the specified save slot.
@@ -136,7 +119,9 @@ Tells the focused character to look at the specified target. Current targets inc
 
 ### `/music <track>`
 
-Sets the music audio loop. Options are found in the Audio Music Bucket. For a complete list: `/list music`.
+Sets the music audio loop. Options are found in the Audio Music Bucket. 
+
+For a complete list: `/list music`.
 
 **<**track**>**---	**Description**
 
@@ -157,19 +142,38 @@ Sets the music audio loop. Options are found in the Audio Music Bucket. For a co
 
 ### `/notify title="<title>" [text="<text>"]`
 
-Puts up a notification box with a title and optional text. Best to have it include a question like “Understood?” and have a **[yes]** choice immediately after so the player can read it at their own speed.
+Puts up a notification box with a title and optional text. 
+
+Best to have it include a question like “Understood?” and have a **[yes]** choice immediately after so the player can read it at their own speed.
 
 
 ### `/open_link <url>`
 
-This opens a web page to the specified **<url>**. This is currently used to open the page with the access code when trying to enter an early access area.
+This opens a web page to the specified **<url>**. 
+
+This is currently used to open the page with the access code when trying to enter an early access area.
 
 
 ### `/perform <performance> [<emotion> [<intensity>]]`
 
-This tells the focused character to perform an animation. This can also sometimes include sounds, such as performances of the ‘crowd’ character in the Headmistress’ auditorium. See `/list performances` for a complete list.
+This tells the focused character to perform an animation. 
+
+This can also sometimes include sounds, such as performances of the ‘crowd’ character in the Headmistress’ auditorium. 
+
+See `/list performances` for a complete list.
 
 Additionally, you can add an optional emotion and emotion intensity. See `/emotion` above.
+
+
+### `[pose:<pose_name>]`
+
+When this choice is available, the player is shown Pose Tracker UI so they see how close they are to the proper pose. 
+
+When the player holds the pose for a second, the associated **[pose]** choice is chosen.
+
+Note: You can have more than one **[pose]** choice. These will show up as two or more pose trackers and the name of the pose will appear under each tracker.
+
+Here are some examples. For a full list, see the DomSim Guide to Player Poses or use **/list poses**.
 
 
 ### `/quit`
@@ -184,14 +188,24 @@ Recenters the player or the last used **[move]** or starting spawn point.
 
 ### `/scene <room>.<staging>`
 
-Loads the two Unity scenes that make up a fully assembled scene in the game. The `<room>` part of the name is the room that the scene takes place in. The `<staging>` part of the name is the name of the staged scene that contains the layout of elements in the room like the player’s spawn location, move location, and starting scene characters.
+Loads the two Unity scenes that make up a fully assembled scene in the game. 
 
-Note: You can use `/scene none` to load an empty scene. This is sometimes necessary if you want to transition back to the spawn point of the existing scene (such as for replaying a scene for testing purposes).
+The `<room>` part of the name is the room that the scene takes place in. 
+
+The `<staging>` part of the name is the name of the staged scene that contains the layout of elements in the room like the player’s spawn location, move location, and starting scene characters.
+
+Note: You can use `/scene none` to load an empty scene. 
+
+This is sometimes necessary if you want to transition back to the spawn point of the existing scene (such as for replaying a scene for testing purposes).
 
 
 ### `/sound <sound_name>`
 
-Plays a one-off audio file. Options are found in the Sound Bucket. For a complete list: `/list sounds`.
+Plays a one-off audio file. 
+
+Options are found in the Sound Bucket. 
+
+For a complete list: `/list sounds`.
 
 **<sound_name>**---	**Description**
 
@@ -199,27 +213,30 @@ slap	The slap sound used for inappropriate touching.
 
 ### `/wait [<seconds>]`
 
-Waits for a set amount of time before continuing. This is the equivalent of using the `[continue]` choice. `<seconds>` determines how long to wait. If not included, `/wait` will pause for 1 second.
+Waits for a set amount of time before continuing. 
+
+This is the equivalent of using the `[continue]` choice. 
+
+`<seconds>` determines how long to wait. 
+
+If not included, `/wait` will pause for 1 second.
 
 
 ## Ink Script Choices
 
-### `[yes] / [no]`
 
-These two choices are the default yes/no options for the player.
+### `[character-choice:<choice>]`
 
-⦁	**[yes]** responds to the player’s head nod (up and down)
-⦁	**[no]** responds to the player’s head shake (left and right)
+Determines the player’s gender choice in the Hallway scene. 
 
+Currently, the options are ‘male’ and ‘female’. 
 
-### `[timeout] / [timeout:<seconds>]`
+Eventually, we hope to include ‘futa’ and break out pronouns and voice as separate options.
 
-A ‘wait’ choice that is used as a way to tell when the player is indecisive. Waits for **<seconds>** then selects the **[timeout]** choice. Default is 7 seconds.
-
-
-### `[wait] / [wait:<seconds>]`
-
-A ‘wait’ choice that usually represents a short pause or used for explicit timing. Waits for <seconds> then selects the [wait] choice. Default is 1 second. If used as the only choice, this acts exactly the same as using the /wait command.
+**<**choice**>**---	**Description**
+* male---	Chooses the male voice, body, and pronouns.
+* female---	Chooses the female voice, body, and pronouns.
+* pet--- (in-progress)	Chooses the female voice, body, and pronouns, but with a penis.
 
 
 ### `[continue] / [continue:<seconds>]`
@@ -234,8 +251,14 @@ For example, the **[yes]** and **[no]** choices will be tracked and detected bef
 ### `[distracted] / [pay-attention]`
 
 These two choices are driven by the Focused Character’s head and whether or not it is inside an area around the center of the player’s field of view. A 1-second timer determines if they are ‘distracted’ (looking away from the Focused Character for more than 1 second) or ‘paying attention’ looking at the Focused Character for more than 1 second).
-⦁	**[distracted]** - If this choice is available, it is triggered by the player looking away from the Focused Character for more than 1 second.
-⦁	**[pay-attention]** - If this choice is available, it is triggered by the player looking at the Focused Character for more than 1 second. This is usually used after the player has triggered the **[distracted]** choice to see when they look back.
+* **[distracted]** - If this choice is available, it is triggered by the player looking away from the Focused Character for more than 1 second.
+* **[pay-attention]** - If this choice is available, it is triggered by the player looking at the Focused Character for more than 1 second. This is usually used after the player has triggered the **[distracted]** choice to see when they look back.
+
+
+### `[hold] / [roll]`
+These two are used in Nega’s dice game.
+* **[hold]** is selected when the player grabs the dice from Nega by pulling the trigger/pressing the mouse button.
+* **[roll]** is selected when the player releases the dice to roll them by releasing the trigger or mouse button.
 
 
 ### `[move] / [move:<location>] / [move:<location> (<status>)]`
@@ -244,13 +267,39 @@ Triggered when the player moves to a location. The choice itself also determines
 
 The <status> portion allows the move location to show it’s current status. If the [move] choice isn’t there at all, then it is invisible and disabled.
 
-**<status>**	**Description**
-unlocked	Available for the player to use it. (default)
-under_construction	Currently unavailable with a lock on it and an ‘under construction’ tag.
-early_access	Shows with the ‘early access’ tag. Available if the early access code has been entered or will ask for the code if it hasn’t been entered yet.
+**<**status**>**---	**Description**
+* unlocked---	Available for the player to use it. (default)
+* under_construction---	Currently unavailable with a lock on it and an ‘under construction’ tag.
+* early_access---	Shows with the ‘early access’ tag. Available if the early access code has been entered or will ask for the code if it hasn’t been entered yet.
 
+
+### `[react-success] / [react-fail]`
+
+This is used for testing the player for a ‘sudden jerk’ such as testing it the player is reacting appropriately to being slapped or spanked.
+
+* **[react-success]** is chosen when the player reacts in time.
+
+* **[react-fail]** is chosen when the player fails to react in time. (Like a very short [timeout].)
+
+
+### `[timeout] / [timeout:<seconds>]`
+
+A ‘wait’ choice that is used as a way to tell when the player is indecisive. Waits for **<seconds>** then selects the **[timeout]** choice. Default is 7 seconds.
+
+
+### `[yes] / [no]`
+
+These two choices are the default yes/no options for the player.
+
+* **[yes]** responds to the player’s head nod (up and down)
+* **[no]** responds to the player’s head shake (left and right)
 
 
+### `[wait] / [wait:<seconds>]`
+
+A ‘wait’ choice that usually represents a short pause or used for explicit timing. Waits for <seconds> then selects the [wait] choice. Default is 1 second. If used as the only choice, this acts exactly the same as using the /wait command.
+
+
 ## Other Ink Script Info
 
 ### VO Delays
@@ -331,12 +380,7 @@ Sad	Inner eyebrows up and furrowed. Frown. Pursed lips.
 ![sad](https://user-images.githubusercontent.com/12089633/235488922-fb95e50c-1733-4e03-b966-f7ad30de5fc2.png)
 
 
-`[pose:<pose_name>]`
-When this choice is available, the player is shown Pose Tracker UI so they see how close they are to the proper pose. When the player holds the pose for a second, the associated **[pose]** choice is chosen.
 
-Note: You can have more than one **[pose]** choice. These will show up as two or more pose trackers and the name of the pose will appear under each tracker.
-
-Here are some examples. For a full list, see the DomSim Guide to Player Poses or use **/list poses**.
 
 ***
 
