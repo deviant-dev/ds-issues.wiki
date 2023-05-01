@@ -91,7 +91,7 @@ Just like the project-wide version, this gives you a script-like summary of all 
 # Folders
 
 
-The tags are ‘namespaced’-LINK ME via the knot names in Ink, so when a new knot is created, the numbering can start over from #01. It’s best practice to use a single knot name for a given scene. You can still use stitch names to separate out sections within a scene.
+The tags are [‘namespaced’](https://en.wikipedia.org/wiki/Namespace) via the knot names in Ink, so when a new knot is created, the numbering can start over from #01. It’s best practice to use a single knot name for a given scene. You can still use stitch names to separate out sections within a scene.
 
 To keep the file creation simple, we use just these numbers for the audio and lipsync file names and use the folders to separate out these files. That means the VO folders inside <project>/Assets/_VO/ must match the knot names in ink. If you aren’t sure what the folder name should be, note that the Ink Todo List window will show these missing VO files after the ink file has been tagged. (e.g. ‘yuki_intro.266’ means that file ‘266.asset’ LipSync file is missing from the <project>/Assets/_VO/yuki_intro folder)
 
