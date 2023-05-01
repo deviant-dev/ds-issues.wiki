@@ -17,7 +17,9 @@ This tool is used to discover missing things by combining regex matches in the i
 
 
 
-IMAGE HERE
+
+![ink_todo](https://user-images.githubusercontent.com/12089633/235526610-06144658-26c4-461c-a41c-a2b5563a5f1b.png)
+
 
 
 1. The ‘VO’ section will show you all the lines that are tagged, but don’t have a matching LipSync file.
@@ -38,7 +40,9 @@ To tag a VO file:
 4. Right-click and select ‘Tag Ink Lines’
 
 
-IMAGE HERE
+
+![ink_tag](https://user-images.githubusercontent.com/12089633/235526681-1a7362fe-be66-4d02-8734-7ec983c2e5a2.png)
+
 
 
 The Ink script should compile and you should see unique tag IDs added to each of the VO lines in the ink script file.
@@ -50,10 +54,11 @@ The tagging system is aware of existing tags both from commented out lines in th
 Now that the ink script file is tagged, you can get the audio recording script for the entire project or each individual scene.
 
 ## Project-wide Recording Script
-For the missing lines across the whole project, use Window > Rogo Digital > Export Missing Lines to HTML.
+For the missing lines across the whole project, use Window > Rogo Digital > Export Missing Tagged Lines to HTML.
 
 
-IMAGE GOES HERE
+![export_missing_html](https://user-images.githubusercontent.com/12089633/235526762-fe861579-e962-4b82-b8df-c49935a17773.png)
+
 
 
 
@@ -64,8 +69,8 @@ The exported file is created in <project>/Exports/ folder and is automatically o
 Menu Options:
 * **Export Transcript** - This exports the all lines to a format that can be copy/pasted into a Google Spreadsheet.
 * **Export Transcript to HTML** - This exports all lines to a format ready to be read by a VO artist.
-* **Export Missing Lines** - This exports all tagged lines that don’t have a LipSync file to a format that can be copy/pasted into a Google Spreadsheet.
-* **Export Missing Lines to HTML** - This exports all tagged lines that don’t have a LipSync file to a format ready to be ready to read by a VO artist.
+* **Export Missing Tagged Lines** - This exports all tagged lines that don’t have a LipSync file to a format that can be copy/pasted into a Google Spreadsheet.
+* **Export Missing Tagged Lines to HTML** - This exports all tagged lines that don’t have a LipSync file to a format ready to be ready to read by a VO artist.
 
 
 
@@ -75,7 +80,9 @@ For the missing lines for a specific scenario:
 2. Right-click on the file
 3. Select ‘Export Missing Lines to HTML’
 
-IMAGE GOES HERE
+
+![scene_export_missing_html](https://user-images.githubusercontent.com/12089633/235526863-36196e92-8df9-486c-b2b0-b41686cd209e.png)
+
 
 
 Just like the project-wide version, this gives you a script-like summary of all the missing lines separated by Knot, stitch, and character and each line has it’s unique ID appended and it’s emotion and amount if specified before the line.
@@ -108,13 +115,15 @@ Use these filters to standardize the volume of the audio and make it ready for m
 To mark up the audio file:
 1. Open the ‘Diagnostics’ window
 2. Select the ‘Mark Audio’ effect
-3. Open settings. These will need to be adjusted based on the audio recorded and the spacing of the voice over artist’s pauses. You can try using ‘Find Levels’ to have it scan the file for the current levels. Here are some settings I’ve used:
+3. Open settings. These will need to be adjusted based on the audio recorded and the spacing of the voice over artist’s pauses. Use the find levels function, let the computer do the thinking for you.
+
+![marking](https://user-images.githubusercontent.com/12089633/235527912-b77e1275-be2a-41ed-9dc4-cb3f20adb5d3.png)
 
 
-IMAGE GOES HERE
+
 
 4. Click ‘Scan’
-5. Test the scanned audio to make sure it separated out properly and isn’t cutting off any of the VO pieces. Adjust settings and re-scan until the separation feels right. (Note: Some will need to be adjusted manually.
+5. Test the scanned audio to make sure it separated out properly and isn’t cutting off any of the VO pieces. Adjust settings and re-scan until the separation feels right. (Note: Some will need to be adjusted manually; and that's okay.)
 6. Click ‘Mark All’
 
 
@@ -128,8 +137,9 @@ You’ll now need to number the individual marked pieces to match the numbers in
 6. If it is a duplicate line, keep the marker that sounds best and remove the others
 7. If the line was said slightly differently, be sure to update and save the Ink script since the LipSync system will be using the text to generate the phonemes.
 8. Use ‘/’ to edit the marker name and type in the number at the end of the VO line
+9. ‘alt + l/r’ key allows for jumping between markers. Very useful shortcut, it becomes muscle memory in no time.
 
-Note: If you want more than one take of the same line, the system supports randomizing between multiple versions. There is a tool in Unity to deal with the `filenumber_(copy)` that windows generates on export.
+Note: If you want more than one take of the same line, the Unity supports randomizing between multiple versions. There is a tool to rename the `filenumber_(copy)` that windows generates on export. It's quite common to have 3 takes of the same line. Why discard good work?
 
 
 ## Exporting
@@ -139,11 +149,15 @@ Now that all the markers have been either numbered or removed, you are ready to 
 
 
 
-IMAGE GOES HERE
+![export_markers](https://user-images.githubusercontent.com/12089633/235528708-08af9f6b-7963-4143-9740-934b92f821d2.png)
 
 
-3. Update the Location to be the <project>/Assets/_VO folder that matches the knot name in the ink script.
+
+3. Update the Location to your desired destination. I think it's a good habit to export markers into a separate folder first, then drag-and-drop into Unity.
 4. Makes sure the export is 32-bit 48000 Hz Mono .ogg and doesn’t include metadata.
+![ogg](https://user-images.githubusercontent.com/12089633/235529064-95fdce70-6d48-450e-9a0e-c0400afd3116.png)
+
+
 5. Click 'Export'.
 
 Note: Be sure to save the tagged original .wav file with metadata so you can keep your tags in case you need to re-export the audio for some reason.
@@ -156,7 +170,7 @@ First, make sure that the Lip Sync system is set up. This should be a one-time s
 1. Select Window > Rogo Digital > LipSync Pro > AutoSync Setup Wizard
 2. Click ‘Auto-Detect Path’
 3. Make sure the SoX Sound Exchange Path is set to:
-Assets/Rogo Digital/LipSync Pro/AutoSync/SoX Sound Exchange/sox-14.4.2-win32/sox.exe
+Assets/Rogo Digital/LipSync Pro/AutoSync/SoX Sound Exchange/sox-(version Number)-win32/sox.exe
 4. Click ‘Continue’
 5. Click ‘Continue’
 6. Make sure the MFA Aligner Application Path is set to:
@@ -171,28 +185,37 @@ Let’s also make sure the LipSync Transcript Table is assigned. This table allo
 3. Select ‘Default (English)’ in the list of Presets
 4. Make sure the Conversion Table (.csv) is set to ‘LipSync Transcript Table’. If not, drag it in from the root of the <project>/Assets/_VO folder.
 
-IMAGE GOES HERE
+![table](https://user-images.githubusercontent.com/12089633/235529342-053eb1c1-7661-4eb7-b97c-cc464a5a7400.png)
+
 
 
 1. Select Window > Rogo Digital > Create Missing Lip Sync Files in the Unity project
+
+
+
+![create_lipsync](https://user-images.githubusercontent.com/12089633/235529372-1db8bda9-3dfc-4701-936b-b812dad0e1de.png)
+
+
 2. Verify the list of .wav files that are to be Lip Synced and if it looks good, select ‘Create’.
 
-IMAGE GOES HERE
+![mfa_goes_brr](https://user-images.githubusercontent.com/12089633/235530360-fa9071d0-ad29-4967-af5d-5910c7559cb4.png)
+
 
 3. Wait for the Lip Sync process to complete.
+Protip: If you click away from Unity, the LipSync process **will** stop. You must re-focus Unity for it to continue. Time to get some water.
 
 Once all that processing is done, you should now have LipSync files for all your .wav files.
 
-Note: If you click away from Unity, the LipSync process will often stop. You must re-focus Unity for it to continue. Time to get a coffee.
-
 Note: Sometimes LipSync will fail and give a mysterious ‘MFA Application Failed’ error message. Try running ‘Create Missing Lip Sync Files’ again. No idea why, but it doesn’t ‘take’ sometimes.
 
-Note: Very small audio files will sometimes always return ‘MFA Application Failed’ error and never create a Lip Sync file. In this case, you’ll need to manually create one. Use [Rogo Digital’s documentation](https://rogodigital.gitbook.io/lipsync-pro/editor-windows-and-inspectors/clip-editor) on how to manually create Lip Sync files.
+Note: Very small audio files will sometimes return ‘MFA Application Failed’ error and never create a Lip Sync file. In this case, you’ll need to manually create one. Use [Rogo Digital’s documentation](https://rogodigital.gitbook.io/lipsync-pro/editor-windows-and-inspectors/clip-editor) on how to manually create Lip Sync files.
 
 
-Note: VO with yells or wordless expressions will often LipSync incorrectly and won’t have proper mouth movement during those wordless expressions. You’ll need to manually edit the Lip Sync files for these VO types.
+VO with yells or wordless expressions will often LipSync incorrectly and won’t have proper mouth movement during those wordless expressions. You’ll need to manually edit the Lip Sync files for these VO types.(Or fudge the Ink script until Unity processes it, then change the word back in the Ink script. Nobody will notice, if the lips are slightly wonky for just one line of dialogue, riiiiight?)
 
-Note: If there is an unknown word, an error message will say so. No need to edit the ink script. Instead, add that word to the LipSync Transcript Table.csv file and re-run ‘Create Missing Lip Sync Files’.
+If there is an unknown word, an error message will say so. No need to edit the ink script. Instead, add that word to the LipSync Transcript Table.csv file and re-run ‘Create Missing Lip Sync Files’.(Sometimes, you'll be fighting with the transcript table for much longer than is reasonable. Hmmmmmm. Fudge it again, boss)
+
+
 
 
 # VO Delays
