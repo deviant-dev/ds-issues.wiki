@@ -3,10 +3,10 @@ Examples of currently available emotional expressiveness
 
 
 
-<emotion> | Description | Reference
+<**emotion**> | Description | Reference
 -- | -- | --
 Neutral | Default ‘idle’ expression. |![neutral](https://user-images.githubusercontent.com/12089633/235533046-abb7909d-89f9-419e-af7d-529fe2a2e89f.png)
-Amused | Soft smile/smirk with soft eyes. One rised eyebrow. |![amused](https://user-images.githubusercontent.com/12089633/235533065-42b2eb90-ca87-41f2-bf57-ad07b2afb27e.png)
+Amused | Soft smile/smirk with soft eyes. One raised eyebrow. |![amused](https://user-images.githubusercontent.com/12089633/235533065-42b2eb90-ca87-41f2-bf57-ad07b2afb27e.png)
 Happy | Smiling with narrowed eyes. |![happy](https://user-images.githubusercontent.com/12089633/235533084-060fe359-b500-4f7f-952e-653d829f6e37.png)
 Excited | Open mouth, eyebrows up, eyes wide. |![excited](https://user-images.githubusercontent.com/12089633/235533097-9b8f1e25-314e-45e8-a349-abf1f0346b80.png)
 Aroused | Lidded 'hungry' eyes. Mouth parted or bitten lip. |![aroused](https://user-images.githubusercontent.com/12089633/235533113-cce86cc3-003f-4977-b106-be7bad1c428c.png)
