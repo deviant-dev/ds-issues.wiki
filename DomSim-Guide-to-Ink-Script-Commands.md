@@ -12,7 +12,7 @@ Note: You can use all of these in the in-game debug console. While playing, pres
 
 
 
-## Content
+## Game Content
 
 
 `/notify title="<title>" [text="<text>"]`
@@ -44,12 +44,12 @@ This can also sometimes include sounds, such as performances of the ‘crowd’ 
 
 See **/list performances** for a complete list.
 
-Additionally, you can add an optional emotion and emotion intensity. See **/emotion** above.
+Additionally, you can add an optional emotion and emotion intensity. See EMOTION PAGE.
 
 
 `/character <name> [<perform> [<emotion> [<intensity>]]]`
 Selects a character to focus on and optionally set their current performance and emotion. For a complete list: **/list characters**. 
-For performance options, see **/perform** and for emotion options, see **/emotion** below.
+For performance options, see PERFORMANCES PAGE and for emotion options, see EMOTIONS PAGE.
 
 `/scene <room>.<staging>`
 
@@ -85,13 +85,13 @@ Immediately quits the game.
 `/emotion <emotion> [<intensity>]`
 Sets the focused characters current facial expression. 
 If set, **<intensity>** will determine the amount of the expression to apply over neutral. 
-(Range from 1 to 100. Default is 100) For more information, see the Emotions page.
+(Range from 1 to 100. Default is 100) For more information, see the EMOTIONS PAGE.
 
 `/lookat <target>`
 Tells the focused character to look at a **<target>**. Current targets include ‘player’ or a character name.
 
-## Debug
 
+## Game Debugging
 
 `/list <bucket>`
 Lists out the items in a specific bucket of assets.
@@ -138,7 +138,7 @@ Displays **<message>** in the console as an error.
 
 
 
-## Music
+## Game Music
 
 
 `/ambient <track>`
@@ -177,10 +177,3 @@ For a complete list: `/list music`.
 * yuki---	Yuki’s theme music.
 
 * none or off---	Turns off the music.
-
-
-
-
-
-
-
