@@ -18,9 +18,7 @@ The seemingly duplicate poses are included for completeness, and some are poses 
 
 ***
 
-
 ## Standing Poses
-
 
 <pose_name> | Description | Picture
 -- | -- | --
@@ -36,7 +34,6 @@ stand | Standing upright, both hands behind back at waist level |![stand](https:
 
 ## Crouching/Kneeling Poses
 
-
 <pose_name> | Description | Picture
 -- | -- | --
 hands_raised | Kneeling down, arms extended above head, head facing slightly down |![hands_raised](https://user-images.githubusercontent.com/12089633/235555110-70073e11-4b48-47ee-b253-725bfecc9dcb.jpg)
@@ -51,14 +48,7 @@ present_kneel | Kneeling down, hands on top of head, looking forward |![present_
 sniff_armpit | Standing crouched forward, hands on knees, head level, facing towards the mistress |![sniff_armpit](https://user-images.githubusercontent.com/12089633/235555193-b6e9c9c0-dba6-472f-aee7-1b631ecfff9d.jpg)
 sniff_ass | Standing crouched forward, hands on knees, head level, facing towards the mistress |![sniff_ass](https://user-images.githubusercontent.com/12089633/235555198-c1176eb9-c7b1-447b-b5d1-055b16426512.jpg)
 
-
-
-
-
-
 ## Floor Poses
-
-
 
 <pose_name> | Description | Picture
 -- | -- | --
@@ -83,15 +73,10 @@ sniff_crotch_chair | Kneeling down, hands on floor, head off of floor, looking f
 
 <pose_name> | Description | Picture
 -- | -- | --
-puppy_back | Lying face up on floor, knees raised to chest, hands at chest, head raised |  
-
-puppy_back_no | Lying face up on floor, knees raised to chest, left hand raised, right hand at chest, head raised |  
-
-puppy_back_yes | Lying face up on floor, knees raised to chest, right hand raised, left hand at chest, head raised |  
-
-puppy_beg | Kneeling down, torso raised, hands at chest, head is level w ground |  
-
-
+puppy_back | Lying face up on floor, knees raised to chest, hands at chest, head raised |![puppy_back](https://user-images.githubusercontent.com/12089633/235557958-60e7ee09-1f25-4a27-8540-3a8f4ef2bc43.jpg)
+puppy_back_no | Lying face up on floor, knees raised to chest, left hand raised, right hand at chest, head raised |![puppy_back_no](https://user-images.githubusercontent.com/12089633/235557965-4d657efa-21b0-4245-8dc5-eefcf0f9768b.jpg)
+puppy_back_yes | Lying face up on floor, knees raised to chest, right hand raised, left hand at chest, head raised |![puppy_back_yes](https://user-images.githubusercontent.com/12089633/235557974-650160c4-decc-436c-9458-e0685b68208f.jpg)
+puppy_beg | Kneeling down, torso raised, hands at chest, head is level w ground |![puppy_beg](https://user-images.githubusercontent.com/12089633/235557985-4688e0d1-5ae8-4b18-8074-295a036b1703.jpg)
 puppy_confused | Kneeling down, hands on floor, head off of floor and tilted to players right side |![puppy_confused](https://user-images.githubusercontent.com/12089633/235555832-b3d3a59a-c378-413d-822a-8b483d728c2c.jpg)
 puppy_horny | Kneeling down, hands on floor, head off of floor, looking upwards |![puppy_horny](https://user-images.githubusercontent.com/12089633/235555818-b975327a-eb2e-434c-a5a8-509ce563997f.jpg)
 puppy_hungry | Kneeling down, torso upright, right hand at waist, left hand at stomach, head is level w ground |![puppy_hungry](https://user-images.githubusercontent.com/12089633/235555812-710ef755-7d72-4759-ba13-ab5be5c22abb.jpg)
@@ -102,10 +87,3 @@ puppy_sorry | Kneeling down, hands on ground, head off of ground and looking dow
 puppy_thirsty | Kneeling down, torso elevated, left hand at waist, right hand raised to face, head is level w ground |![puppy_thirsty](https://user-images.githubusercontent.com/12089633/235555747-738e62dd-4e5d-4e07-b3cd-34b787fd5a61.jpg)
 puppy_tired | Kneeling down, both hands on ground, head off of ground and looking down |![puppy_tired](https://user-images.githubusercontent.com/12089633/235555678-61f7327a-8f78-473d-9a97-05eaa457ea3c.jpg)
 puppy_yes | Kneeling down, torso elevated, left hand on ground, right hand raised, head is level w ground |![puppy_yes](https://user-images.githubusercontent.com/12089633/235555691-ede155df-cd42-42c5-9ff2-eb004276552a.jpg)
-
-
-
-
-
-
-
