@@ -90,40 +90,18 @@ puppy_back_no | Lying face up on floor, knees raised to chest, left hand raised,
 puppy_back_yes | Lying face up on floor, knees raised to chest, right hand raised, left hand at chest, head raised |  
 
 puppy_beg | Kneeling down, torso raised, hands at chest, head is level w ground |  
+
+
 puppy_confused | Kneeling down, hands on floor, head off of floor and tilted to players right side |![puppy_confused](https://user-images.githubusercontent.com/12089633/235555832-b3d3a59a-c378-413d-822a-8b483d728c2c.jpg)
-
-
 puppy_horny | Kneeling down, hands on floor, head off of floor, looking upwards |![puppy_horny](https://user-images.githubusercontent.com/12089633/235555818-b975327a-eb2e-434c-a5a8-509ce563997f.jpg)
-
-
 puppy_hungry | Kneeling down, torso upright, right hand at waist, left hand at stomach, head is level w ground |![puppy_hungry](https://user-images.githubusercontent.com/12089633/235555812-710ef755-7d72-4759-ba13-ab5be5c22abb.jpg)
-
-
-puppy_no | Kneeling down, torso elevated, right hand on ground, left hand raised, head is level w ground |  
-![puppy_no](https://user-images.githubusercontent.com/12089633/235555801-789c2885-66e2-43d1-a8f2-253998126438.jpg)
-
-
-puppy_playful | Kneeling down, hands on ground outstretched, head off of ground and looking forward |  
-![puppy_playful](https://user-images.githubusercontent.com/12089633/235555795-92f2e598-6f69-453f-bb45-bc10d9025cab.jpg)
-
-
-puppy_sit | Kneeling down, torso elevated, hands on ground, head is level w ground |  
-![puppy_sit](https://user-images.githubusercontent.com/12089633/235555783-b41fafa7-850b-4a45-93da-56b4953e8107.jpg)
-
-
-puppy_sorry | Kneeling down, hands on ground, head off of ground and looking down |  
-![puppy_sorry](https://user-images.githubusercontent.com/12089633/235555775-39a997b3-abf0-460f-a58a-bf6770693001.jpg)
-
-
-puppy_thirsty | Kneeling down, torso elevated, left hand at waist, right hand raised to face, head is level w ground |  
-![puppy_thirsty](https://user-images.githubusercontent.com/12089633/235555747-738e62dd-4e5d-4e07-b3cd-34b787fd5a61.jpg)
-
-puppy_tired | Kneeling down, both hands on ground, head off of ground and looking down |  
-![puppy_tired](https://user-images.githubusercontent.com/12089633/235555678-61f7327a-8f78-473d-9a97-05eaa457ea3c.jpg)
-
-
-puppy_yes | Kneeling down, torso elevated, left hand on ground, right hand raised, head is level w ground |  
-![puppy_yes](https://user-images.githubusercontent.com/12089633/235555691-ede155df-cd42-42c5-9ff2-eb004276552a.jpg)
+puppy_no | Kneeling down, torso elevated, right hand on ground, left hand raised, head is level w ground |![puppy_no](https://user-images.githubusercontent.com/12089633/235555801-789c2885-66e2-43d1-a8f2-253998126438.jpg)
+puppy_playful | Kneeling down, hands on ground outstretched, head off of ground and looking forward |![puppy_playful](https://user-images.githubusercontent.com/12089633/235555795-92f2e598-6f69-453f-bb45-bc10d9025cab.jpg)
+puppy_sit | Kneeling down, torso elevated, hands on ground, head is level w ground |![puppy_sit](https://user-images.githubusercontent.com/12089633/235555783-b41fafa7-850b-4a45-93da-56b4953e8107.jpg)
+puppy_sorry | Kneeling down, hands on ground, head off of ground and looking down |![puppy_sorry](https://user-images.githubusercontent.com/12089633/235555775-39a997b3-abf0-460f-a58a-bf6770693001.jpg)
+puppy_thirsty | Kneeling down, torso elevated, left hand at waist, right hand raised to face, head is level w ground |![puppy_thirsty](https://user-images.githubusercontent.com/12089633/235555747-738e62dd-4e5d-4e07-b3cd-34b787fd5a61.jpg)
+puppy_tired | Kneeling down, both hands on ground, head off of ground and looking down |![puppy_tired](https://user-images.githubusercontent.com/12089633/235555678-61f7327a-8f78-473d-9a97-05eaa457ea3c.jpg)
+puppy_yes | Kneeling down, torso elevated, left hand on ground, right hand raised, head is level w ground |![puppy_yes](https://user-images.githubusercontent.com/12089633/235555691-ede155df-cd42-42c5-9ff2-eb004276552a.jpg)
 
 
 
