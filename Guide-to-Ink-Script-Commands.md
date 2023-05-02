@@ -7,13 +7,7 @@ Note: You can use all of these in the in-game debug console. While playing, pres
 
 ***
 
-
-
-
-
-
 ## Game Content
-
 
 `/notify title="<title>" [text="<text>"]`
 Puts up a notification box with a title and optional text. 
@@ -24,17 +18,20 @@ Best to have it include a question like “Understood?” and have a **[yes]** c
 Triggers custom GameEvents that specific scenes or systems know about.
 Currently supported actions include:
 
-* open_journal---	Opens the player’s journal.
+<action_name> | Description
+-- | --
+open_journal | Opens the player’s journal.
+close_journal | Closes the player’s journal.
+raise_curtains | Raises the curtains in the Head Mistress’ auditorium.
+force_dice | Forces the dice to all cups so Nega can cheat.
+equip_cock | Equips the player’s penis or strap-on, depending on gender.
+restart | Restart the demo.
 
-* close_journal---	Closes the player’s journal.
 
-* raise_curtains---	Raises the curtains in the Head Mistress’ auditorium.
 
-* force_dice---	Forces the dice to all cups so Nega can cheat.
 
-* equip_cock---	Equips the player’s penis or strap-on, depending on gender.
 
-* restart---	Restart the demo.
+
 
 
 `/perform <performance> [<emotion> [<intensity>]]`
@@ -96,25 +93,18 @@ Tells the focused character to look at a **<target>**. Current targets include �
 `/list <bucket>`
 Lists out the items in a specific bucket of assets.
 
-* actions---	List of actions available for the **/action** command.
-
-* ambient---	List of ambient audio tracks available for the **/ambient <track>** command.
-
-* music---	List of music audio tracks for the **/music <track>** command.
-
-* characters---	List of available characters available for the **/character <character_name>** command.
-
-* choices---	List of all **[choice]** options available for scripting.
-
-* commands---	List of all **/command** options available for scripting.
-
-* performances---	List of all available performances for the **/perform <performance>** command.
-
-* poses---	List of all available player poses for the **/pose <pose_name>** command.
-
-* scenes---	List of all available scenes for the **/scene <room>.<staging>** command.
-
-* vo---	List of all available VO lines available. (Warning: Very long).
+<**bucket**> | Description
+-- | --
+actions | List of actions available for the /action command.
+ambient | List of ambient audio tracks available for the /ambient <track> command.
+music | List of music audio tracks for the /music <track> command.
+characters | List of available characters available for the /character <character_name> command.
+choices | List of all [choice] options available for scripting.
+commands | List of all /command options available for scripting.
+performances | List of all available performances for the /perform <performance> command.
+poses | List of all available player poses for the /pose <pose_name> command.
+scenes | List of all available scenes for the /scene <room>.<staging> command.
+vo | List of all available VO lines available. (Warning: Very long).
 
 
 
