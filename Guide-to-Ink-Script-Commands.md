@@ -46,7 +46,7 @@ Additionally, you can add an optional emotion and emotion intensity. See EMOTION
 
 `/character <name> [<perform> [<emotion> [<intensity>]]]`
 Selects a character to focus on and optionally set their current performance and emotion. For a complete list: **/list characters**. 
-For performance options, see PERFORMANCES PAGE and for emotion options, see EMOTIONS PAGE.
+For performance options, see PERFORMANCES PAGE and for emotion options, see [Emotions Page](https://github.com/deviant-dev/ds-issues/wiki/Guide-to-Emotions).
 
 `/scene <room>.<staging>`
 
@@ -82,7 +82,7 @@ Immediately quits the game.
 `/emotion <emotion> [<intensity>]`
 Sets the focused characters current facial expression. 
 If set, **<intensity>** will determine the amount of the expression to apply over neutral. 
-(Range from 1 to 100. Default is 100) For more information, see the EMOTIONS PAGE.
+(Range from 1 to 100. Default is 100) For more information, see the [Emotions Page](https://github.com/deviant-dev/ds-issues/wiki/Guide-to-Emotions).
 
 `/lookat <target>`
 Tells the focused character to look at a **<target>**. Current targets include ‘player’ or a character name.
@@ -135,35 +135,32 @@ Displays **<message>** in the console as an error.
 Sets the ambient audio loop. Options are found in the Audio Ambient Bucket. 
 For a complete list: `/list ambient`.
 
-* crowd---	Murmuring crowd sounds used in the Auditorium.
-
-* orgy---	Orgy sounds used in the Goddess’ intro.
-
-* rain---	Rain sounds used in the Goddess’ bedchamber and entry.
-
-* none or off---	Turns off the ambient sound.
+<**track**> | Description
+-- | --
+crowd | Murmuring crowd sounds used in the Auditorium.
+orgy | Orgy sounds used in the Goddess’ intro.
+rain | Rain sounds used in the Goddess’ bedchamber and entry.
+none **or** off | Turns off the ambient sound.
 
 `/sound <sound_name>`
 Plays a one-off audio file. 
 Options are found in the Sound Bucket. 
 For a complete list: `/list sounds`.
 
-* slap---	The slap sound used for inappropriate touching.
+<**sound_name**> | Description
+-- | --
+slap | The slap sound used for inappropriate touching.
 
 `/music <track>`
 Sets the music audio loop. Options are found in the Audio Music Bucket. 
 For a complete list: `/list music`.
 
-* entry---	Music used in the intro and entryway.
-
-* goddess---	Goddess’ theme music.
-
-* headmistress---	Headmistress’ theme music.
-
-* nega---	Nega’s theme music.
-
-* nega-reward---	Nega’s reward theme music.
-
-* yuki---	Yuki’s theme music.
-
-* none or off---	Turns off the music.
+<**track**> | Description
+-- | --
+entry | Music used in the intro and entryway.
+goddess | Goddess’ theme music.
+headmistress | Headmistress’ theme music.
+nega | Nega’s theme music.
+nega-reward | Nega’s reward theme music.
+yuki | Yuki’s theme music.
+none **or** off | Turns off the music.
