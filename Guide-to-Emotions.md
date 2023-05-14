@@ -25,4 +25,4 @@ Disgusted | Furrowed brow, deep frown or curled lip, pinched nose. Pursed mouth.
 Angry | Furrowed brow. Narrowed eyes. Curled lip. |![angry](https://user-images.githubusercontent.com/12089633/235533179-99195cfa-3fd7-4914-969f-7f0e82c9aeda.png)
 Sad | Inner eyebrows up and furrowed. Frown. Pursed lips. |![sad](https://user-images.githubusercontent.com/12089633/235533189-dff0c097-4c24-449a-a134-102cf04b0226.png)
 
-![glass](https://user-images.githubusercontent.com/12089633/235534036-a9a98425-6301-4965-91fd-d7c6c29c9a7a.png)
+-Created by Deviant Dev et al.
