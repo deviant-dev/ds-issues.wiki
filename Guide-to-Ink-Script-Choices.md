@@ -74,3 +74,5 @@ These two choices are the default yes/no options for the player.
 
 * **[yes]** responds to the player’s head nod (up and down)
 * **[no]** responds to the player’s head shake (left and right)
+
+-Created by Deviant Dev et al.
