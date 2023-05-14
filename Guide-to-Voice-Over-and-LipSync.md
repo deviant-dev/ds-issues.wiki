@@ -165,9 +165,9 @@ Note: Sometimes LipSync will fail and give a mysterious ‘MFA Application Faile
 
 Note: Very small audio files will sometimes return ‘MFA Application Failed’ error and never create a Lip Sync file. In this case, you’ll need to manually create one. Use [Rogo Digital’s documentation](https://rogodigital.gitbook.io/lipsync-pro/editor-windows-and-inspectors/clip-editor) on how to manually create Lip Sync files.
 
-VO with yells or wordless expressions will often LipSync incorrectly and won’t have proper mouth movement during those wordless expressions. You’ll need to manually edit the Lip Sync files for these VO types.(Or fudge the Ink script until Unity processes it, then change the word back in the Ink script. Nobody will notice, if the lips are slightly wonky for just one line of dialogue, riiiiight?)
+VO with yells or wordless expressions will often LipSync incorrectly and won’t have proper mouth movement during those wordless expressions. You’ll need to manually edit the Lip Sync files for these VO types.
 
-If there is an unknown word, an error message will say so. No need to edit the ink script. Instead, add that word to the LipSync Transcript Table.csv file and re-run ‘Create Missing Lip Sync Files’.(Sometimes, you'll be fighting with the transcript table for much longer than is reasonable. Hmmmmmm. Fudge it again, boss)
+If there is an unknown word, an error message will say so. No need to edit the ink script. Instead, add that word to the LipSync Transcript Table.csv file and re-run ‘Create Missing Lip Sync Files’.
 
 # VO Delays
 Delays are automatically added between voice-over dialog based on the punctuation at the end of a line.
@@ -181,3 +181,5 @@ Last Character | Delay
 a-z | 0.0s ADDED delay.
 . ? ” ’  ~ ; : ) ] | 0.8s ADDED delay.
 other | 0.4s ADDED delay.
+
+-Created by Deviant Dev et al.
