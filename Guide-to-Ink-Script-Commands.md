@@ -41,7 +41,7 @@ This can also sometimes include sounds, such as performances of the ‘crowd’ 
 
 See **/list performances** for a complete list.
 
-Additionally, you can add an optional emotion and emotion intensity. See EMOTION PAGE.
+Additionally, you can add an optional emotion and emotion intensity. See [Emotions Page](https://github.com/deviant-dev/ds-issues/wiki/Guide-to-Emotions).
 
 
 `/character <name> [<perform> [<emotion> [<intensity>]]]`
@@ -164,3 +164,6 @@ nega | Nega’s theme music.
 nega-reward | Nega’s reward theme music.
 yuki | Yuki’s theme music.
 none **or** off | Turns off the music.
+
+
+-Created by Deviant Dev et al.
