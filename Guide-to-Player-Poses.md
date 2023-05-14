@@ -92,3 +92,7 @@ puppy_sorry | Kneeling down, hands on ground, head off of ground and looking dow
 puppy_thirsty | Kneeling down, torso elevated, left hand at waist, right hand raised to face, head is level w ground |![puppy_thirsty](https://user-images.githubusercontent.com/12089633/235555747-738e62dd-4e5d-4e07-b3cd-34b787fd5a61.jpg)
 puppy_tired | Kneeling down, both hands on ground, head off of ground and looking down |![puppy_tired](https://user-images.githubusercontent.com/12089633/235555678-61f7327a-8f78-473d-9a97-05eaa457ea3c.jpg)
 puppy_yes | Kneeling down, torso elevated, left hand on ground, right hand raised, head is level w ground |![puppy_yes](https://user-images.githubusercontent.com/12089633/235555691-ede155df-cd42-42c5-9ff2-eb004276552a.jpg)
+
+
+
+-Created by Deviant Dev at al.
