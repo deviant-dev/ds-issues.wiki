@@ -85,3 +85,4 @@ From there, we might post questions or have requests for changes before we accep
 Let us know if that works for you or if there are any problems!
 
 -Created by Deviant Dev et al.
+-Edited by headphonetaco et al.
