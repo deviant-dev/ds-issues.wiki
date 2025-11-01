@@ -32,5 +32,6 @@ You can use a controller in Dominatrix Simulator by using the steam input featur
 
 
 -Created by Ropelopunny et al.
+-Edited by headphonetaco et al.
 
 
