@@ -26,3 +26,4 @@ Angry | Furrowed brow. Narrowed eyes. Curled lip. |![angry](https://user-images.
 Sad | Inner eyebrows up and furrowed. Frown. Pursed lips. |![sad](https://user-images.githubusercontent.com/12089633/235533189-dff0c097-4c24-449a-a134-102cf04b0226.png)
 
 -Created by Deviant Dev et al.
+-Edited by headphonetaco et al.
